@@ -14,3 +14,6 @@ print(f'Customer: {customer_name}')
 print(f'Intials: {initials_position}')
 print(f'Service: {service}')
 print(f'Junebug ticket: {has_tc}')
+
+#just getting more practice with string methods and formatting throughout python.
+#I want to make sure I understand how to manipulate strings and format output correctly. This code takes a raw ticket string, processes it to extract relevant information, and formats it for display.
